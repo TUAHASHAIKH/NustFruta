@@ -150,6 +150,12 @@ NUSTFRUTA/
 
 ## Screenshots
 
+<img width="2234" height="1217" alt="image" src="https://github.com/user-attachments/assets/2c0d66c2-4464-436f-ba9d-7c8a1ee8d7a7" />
+<img width="2230" height="1249" alt="image" src="https://github.com/user-attachments/assets/7726c157-dabf-497d-9553-06784cd3b66c" />
+<img width="2227" height="1249" alt="image" src="https://github.com/user-attachments/assets/7859c066-1802-4355-aef6-a3e13ed1529e" />
+
+
+
 ### Customer Interface
 - Homepage with featured products carousel
 - Interactive shopping cart with real-time updates

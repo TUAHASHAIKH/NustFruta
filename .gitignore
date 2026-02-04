@@ -1,0 +1,33 @@
+# PHP
+*.log
+*.cache
+
+# Database
+*.sql.gz
+*.sql.bak
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Uploads (optional - comment out if you want to include uploaded images)
+# uploads/*
+# !uploads/.gitkeep
+
+# Sensitive configuration files
+config.php
+db_config.php
+
+# Temporary files
+*.tmp
+*.temp
+thumb/
+cache/
+
+# OS files
+Thumbs.db
+desktop.ini

@@ -49,9 +49,9 @@
                         echo "<td>" . $row['HostelName'] . "</td>";
                         echo "<td>" . $row['OrderDate'] . "</td>";
                         echo "<td>" . $row['TotalBill'] . "</td>";
-                        echo "<td>" . ($row['is_delivered'] == 1 ? 'Delivered' : 'Not Delivered') . "</td>";
+                        echo "<td>" . $row['Status'] . "</td>";
                         echo "<td>";
-                        if ($row['is_delivered'] != 1) {
+                        if ($row['Status'] != 'Delivered') {
                             echo "<form action='update_order_status.php' method='post'>";
                             echo "<input type='hidden' name='order_id' value='" . $row['OrderID'] . "'>";
                             echo "<button type='submit' class='btn btn-primary'>Mark Delivered</button>";

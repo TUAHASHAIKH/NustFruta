@@ -19,7 +19,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $order_id = $_POST['order_id'];
 
     // Update order status to delivered
-    $sql = "UPDATE orders SET is_delivered = 1 WHERE OrderID = $order_id";
+    $sql = "UPDATE orders SET Status = 'Delivered' WHERE OrderID = $order_id";
 
     if ($conn->query($sql) === TRUE) {
         // Close connection
